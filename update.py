@@ -17,10 +17,10 @@ def language_stats(api_url: str, token: str, readme_path: str) -> None:
     # due to no repos using them
     # that you want to add
     whitelist_languages = [
-            'Julia',
-            'Haskell',
-            'Zig',
-            'Rust'
+            # 'Julia',
+            # 'Haskell',
+            # 'Zig',
+            # 'Rust'
     ]
 
     blacklist_languages = [
